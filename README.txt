@@ -29,3 +29,15 @@ GITHUB PAGES İLE YAYINA ALMA
 3. Settings > Pages bölümünden Deploy from a branch seçin.
 4. Branch olarak main, klasör olarak /(root) seçip Save'e basın.
 5. GitHub Pages bağlantısı hazır olduğunda sayfanız yayınlanır.
+
+
+GÖRSEL DÜZELTMESİ — GITHUB'A GÜNCELLEME
+1. Bu ZIP dosyasını bilgisayarına indir ve Tümünü ayıkla.
+2. GitHub'daki iz--anakkale deposunu aç.
+3. Add file > Upload files seçeneğine tıkla.
+4. Açılan klasördeki index.html, style.css ve assets klasörünün içeriğini yükle.
+5. GitHub aynı isimli dosyaların üzerine yazmayı teklif ederse devam et.
+6. Commit changes ile kaydet.
+7. GitHub Pages birkaç dakika içinde güncellenir.
+
+Not: index.html doğrudan depo ana dizininde kalmalıdır. assets klasörünü de ana dizine yükle.
